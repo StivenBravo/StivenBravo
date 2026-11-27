@@ -14,8 +14,8 @@
   "name": "Carlos Stiven Bravo Malca",
   "role": "QA | Infraestructura TI | Análisis de datos",
   "location": "Chiclayo, Perú",
-  "education": "Ingeniería de Sistemas e Informática - UTP",
-  "focus": ["Pruebas funcionales", "Linux y despliegues", "ETL y Power BI"],
+  "education": "Ingeniería de Sistemas e Informática",
+  "focus": ["Pruebas funcionales", "Linux y despliegues", "SQL"],
   "philosophy": "Crear soluciones confiables y convertir datos en información útil"
 }</code></pre>
 
@@ -91,7 +91,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sbravo27/)
 [![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/StivenBravo)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/stiv33n)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/stivenn_bravo)
 
 <br/>
 
