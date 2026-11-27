@@ -28,7 +28,7 @@
 <img src="https://img.shields.io/badge/Java-0d1117?style=for-the-badge&logo=openjdk&logoColor=ED8B00&labelColor=161b22" alt="Java" />
 <img src="https://img.shields.io/badge/Spring_Boot-0d1117?style=for-the-badge&logo=springboot&logoColor=6DB33F&labelColor=161b22" alt="Spring Boot" />
 <img src="https://img.shields.io/badge/REST_API-0d1117?style=for-the-badge&logo=fastapi&logoColor=009688&labelColor=161b22" alt="API REST" />
-<img src="https://img.shields.io/badge/SQL_Server-0d1117?style=for-the-badge&logo=microsoftsqlserver&logoColor=CC2927&labelColor=161b22" alt="SQL Server" />
+<img src="https://img.shields.io/badge/SQL_Server-0d1117?style=for-the-badge&logo=microsoftsqlserver&logoColor=CC2927&labelColor=161b22" alt="SQL" />
 
 <br/>
 
@@ -42,7 +42,6 @@
 
 <img src="https://img.shields.io/badge/Power_BI-0d1117?style=for-the-badge&logo=powerbi&logoColor=F2C811&labelColor=161b22" alt="Power BI" />
 <img src="https://img.shields.io/badge/SSIS-0d1117?style=for-the-badge&logo=microsoftsqlserver&logoColor=CC2927&labelColor=161b22" alt="SSIS" />
-<img src="https://img.shields.io/badge/DAX-0d1117?style=for-the-badge&logo=powerbi&logoColor=F2C811&labelColor=161b22" alt="DAX" />
 <img src="https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=F05032&labelColor=161b22" alt="Git" />
 
 </div>
@@ -68,7 +67,7 @@
 
 <br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=40404030&height=48&text=Experiencia%20en%20QA&fontSize=22&fontColor=F2F2F2&fontAlignY=50" alt="Experiencia en QA" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=40404030&height=48&text=Experiencia%20en%20QA&fontSize=22&fontColor=F2F2F2&fontAlignY=50" alt="Experiencia en TI" />
 
 ### Grupo Ases · Practicante de desarrollo web
 
