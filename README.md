@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=40404080&height=280&section=header&text=Carlos%20Stiven%20Bravo&fontSize=54&fontColor=F2F2F2&fontAlign=50&fontAlignY=36&desc=QA%20%7C%20Infraestructura%20TI%20%7C%20An%C3%A1lisis%20de%20datos&descSize=18&descColor=B0B0B0&descAlignY=58&animation=fadeIn" alt="Encabezado Carlos Stiven Bravo" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=40404080&height=280&section=header&text=Carlos%20Stiven%20Bravo&fontSize=54&fontColor=F2F2F2&fontAlign=50&fontAlignY=36&desc=QA%20%7C%20Infraestructura%20TI%20%7C%20An%C3%A1lisis%20de%20datos&descSize=18&descColor=B0B0B0&descAlignY=58&animation=fadeIn" alt="Encabezado Stiven Bravo" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=700&color=E6E6E6&center=true&vCenter=true&width=700&lines=Pruebas+funcionales+y+QA;Linux%2C+Docker+y+despliegues;ETL%2C+SQL+y+Power+BI;Estudiante+de+Ingenier%C3%ADa+de+Sistemas)](https://git.io/typing-svg)
 
