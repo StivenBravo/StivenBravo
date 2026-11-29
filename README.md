@@ -10,15 +10,6 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=40404030&height=48&text=Perfil&fontSize=22&fontColor=F2F2F2&fontAlignY=50" alt="Perfil" />
 
-<pre><code>{
-  "name": "Carlos Stiven Bravo Malca",
-  "role": "QA | Infraestructura TI | Análisis de datos",
-  "location": "Chiclayo, Perú",
-  "education": "Ingeniería de Sistemas e Informática",
-  "focus": ["Pruebas funcionales", "Linux y despliegues", "SQL"],
-  "philosophy": "Crear soluciones confiables y convertir datos en información útil"
-}</code></pre>
-
 <br/>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=40404030&height=48&text=Stack%20%7C%20Herramientas&fontSize=22&fontColor=F2F2F2&fontAlignY=50" alt="Stack y herramientas" />
