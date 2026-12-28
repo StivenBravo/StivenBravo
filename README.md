@@ -11,13 +11,13 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=40404030&height=48&text=Sobre%20m%C3%AD&fontSize=22&fontColor=F2F2F2&fontAlignY=50" alt="Sobre mí" />
 
-Egresado de Ingeniería de Sistemas e Informática, orientado al área de **Infraestructura TI y Administración de Sistemas**.
 
-Tengo conocimientos prácticos en Linux, administración de servidores, redes y despliegue de aplicaciones. Me interesa trabajar con sistemas operativos, servicios de red, contenedores y automatización de infraestructura.
+Egresado de Ingeniería de Sistemas e Informática, orientado al área de **Soporte Técnico TI, Infraestructura y Administración de Sistemas**.
 
-Actualmente estoy fortaleciendo mis conocimientos en administración de servidores Linux, Docker, networking y tecnologías orientadas a Cloud Computing.
+Cuento con conocimientos prácticos en Windows y Linux, redes, diagnóstico de equipos y despliegue de aplicaciones. Tengo experiencia utilizando herramientas como Docker, Git y tecnologías de administración de sistemas.
+Actualmente estoy fortaleciendo mis conocimientos en administración de Windows y Linux, networking, virtualización, servicios de infraestructura y tecnologías Cloud.
 
-Mi objetivo es desarrollarme profesionalmente en áreas de **Soporte TI, Operaciones NOC, Infraestructura y Administración de Sistemas**.
+Mi objetivo es desarrollarme profesionalmente en áreas de **Soporte TI, Help Desk, Operaciones NOC, Infraestructura y Administración de Sistemas**, adquiriendo experiencia y fortaleciendo progresivamente mis habilidades técnicas.
 
 <br/>
 
