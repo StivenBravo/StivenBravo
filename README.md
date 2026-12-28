@@ -23,8 +23,9 @@ Actualmente estoy fortaleciendo mis conocimientos en administración de sistemas
 <img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=40404030&height=48&text=Stack%20%7C%20Herramientas&fontSize=22&fontColor=F2F2F2&fontAlignY=50" alt="Stack y herramientas" />
 
 <div align="center">
-<img src="https://img.shields.io/badge/Windows_11-0d1117?style=for-the-badge&logo=windows11&logoColor=0078D4&labelColor=161b22" />
+<img src="https://img.shields.io/badge/Windows%2011-0d1117?style=for-the-badge&logo=windows11&logoColor=0078D4&labelColor=161b22" />
 <img src="https://img.shields.io/badge/Linux-0d1117?style=for-the-badge&logo=linux&logoColor=FCC624&labelColor=161b22" />
+<img src="https://img.shields.io/badge/Wireshark-0d1117?style=for-the-badge&logo=wireshark&logoColor=1679A7&labelColor=161b22" />
 <img src="https://img.shields.io/badge/Ubuntu_Server-0d1117?style=for-the-badge&logo=ubuntu&logoColor=E95420&labelColor=161b22" />
 <img src="https://img.shields.io/badge/PowerShell-0d1117?style=for-the-badge&logo=powershell&logoColor=5391FE&labelColor=161b22" />
 <img src="https://img.shields.io/badge/SSH-0d1117?style=for-the-badge&logo=openssh&logoColor=FFFFFF&labelColor=161b22" />
