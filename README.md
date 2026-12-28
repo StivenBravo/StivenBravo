@@ -10,13 +10,11 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=40404030&height=48&text=Sobre%20m%C3%AD&fontSize=22&fontColor=F2F2F2&fontAlignY=50" alt="Sobre mí" />
 
-Egresado de Ingeniería de Sistemas e Informática, orientado al área de Infraestructura TI, Administración de Sistemas y Cloud Computing.
+¡Hola! Soy Stiven.
 
+Me gusta explorar cómo funcionan las cosas «detrás de escena», experimentando con Linux, infraestructura y desarrollo de software.
 
-
-Cuento con experiencia práctica en despliegue y mantenimiento de aplicaciones, además de conocimientos en administración de servidores Linux, configuración de servicios, redes y contenedores.
-He trabajado con tecnologías y herramientas como Ubuntu Server, SSH, UFW, Nginx, Docker, Docker Compose y Git/GitHub. También cuento con conocimientos de Java, que me permiten comprender el funcionamiento de las aplicaciones y sus procesos de despliegue.
-Actualmente estoy fortaleciendo mis conocimientos en administración de sistemas, redes, automatización y servicios cloud, con el objetivo de desarrollar mi carrera profesional en Infraestructura Tecnológica y Operaciones TI.
+Actualmente estoy aprendiendo, rompiendo cosas y descubriendo cómo hacer que funcionen.
 
 <br/>
 
